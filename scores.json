@@ -1,5 +1,5 @@
 {
- "as_of": "Nov 27 5:24 PM EST",
+ "as_of": "Nov 29 8:21 AM EST",
  "season": 2026,
  "week": 12,
  "status": "in_progress",
@@ -9,7 +9,7 @@
    "a": {
     "tid": 1,
     "team": "Buffalo Bills+",
-    "proj": 109.23,
+    "proj": 108.64,
     "pts": 31.3,
     "rec": "6-5-0",
     "rank": 5,
@@ -18,7 +18,7 @@
    "b": {
     "tid": 9,
     "team": "Ryan-0 Hydrangea-1",
-    "proj": 93.28,
+    "proj": 93.46,
     "pts": 19.6,
     "rec": "5-6-0",
     "rank": 8,
@@ -30,20 +30,20 @@
    "a": {
     "tid": 2,
     "team": "10 Years Later",
-    "proj": 99.52,
+    "proj": 98.83,
     "pts": 26.0,
     "rec": "5-6-0",
     "rank": 9,
-    "win_prob": 0.32
+    "win_prob": 0.31
    },
    "b": {
     "tid": 10,
     "team": "Sharty Waffles",
-    "proj": 100.95,
+    "proj": 101.31,
     "pts": 40.7,
     "rec": "4-7-0",
     "rank": 10,
-    "win_prob": 0.68
+    "win_prob": 0.69
    },
    "status": "in_progress"
   },
@@ -51,20 +51,20 @@
    "a": {
     "tid": 3,
     "team": "American Red Cross",
-    "proj": 109.94,
+    "proj": 110.23,
     "pts": 56.04,
     "rec": "10-1-0",
     "rank": 1,
-    "win_prob": 0.54
+    "win_prob": 0.53
    },
    "b": {
     "tid": 8,
     "team": "Quinn647",
-    "proj": 109.17,
+    "proj": 109.67,
     "pts": 39.0,
     "rec": "6-5-0",
     "rank": 4,
-    "win_prob": 0.46
+    "win_prob": 0.47
    },
    "status": "in_progress"
   },
@@ -72,20 +72,20 @@
    "a": {
     "tid": 4,
     "team": "Foster!AussieForTD",
-    "proj": 84.56,
+    "proj": 84.43,
     "pts": 31.32,
     "rec": "6-5-0",
     "rank": 6,
-    "win_prob": 0.13
+    "win_prob": 0.1
    },
    "b": {
     "tid": 12,
     "team": "The Process",
-    "proj": 110.38,
+    "proj": 116.39,
     "pts": 14.6,
     "rec": "6-5-0",
     "rank": 3,
-    "win_prob": 0.87
+    "win_prob": 0.9
    },
    "status": "in_progress"
   },
@@ -93,20 +93,20 @@
    "a": {
     "tid": 5,
     "team": "I Wish Joel Didn't Confirm",
-    "proj": 114.03,
+    "proj": 113.92,
     "pts": 62.64,
     "rec": "5-6-0",
     "rank": 7,
-    "win_prob": 0.93
+    "win_prob": 0.9
    },
    "b": {
     "tid": 11,
     "team": "The James Connor Experience",
-    "proj": 81.98,
+    "proj": 84.86,
     "pts": 23.9,
     "rec": "2-9-0",
     "rank": 12,
-    "win_prob": 0.07
+    "win_prob": 0.1
    },
    "status": "in_progress"
   },
@@ -114,7 +114,7 @@
    "a": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 94.79,
+    "proj": 94.65,
     "pts": 93.8,
     "rec": "7-4-0",
     "rank": 2,
@@ -123,8 +123,8 @@
    "b": {
     "tid": 7,
     "team": "No means no",
-    "proj": 94.35,
-    "pts": 22.86,
+    "proj": 94.3,
+    "pts": 22.36,
     "rec": "4-7-0",
     "rank": 11,
     "win_prob": 0.01
