@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 2 11:10 AM EST",
+ "as_of": "Dec 2 12:10 PM EST",
  "season": 2026,
  "week": 13,
  "status": "upcoming",
@@ -9,7 +9,7 @@
    "a": {
     "tid": 1,
     "team": "Buffalo Bills+",
-    "proj": 102.88,
+    "proj": 102.87,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 6,
@@ -18,7 +18,7 @@
    "b": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 80.21,
+    "proj": 80.22,
     "pts": 0.0,
     "rec": "8-4-0",
     "rank": 2,
@@ -30,7 +30,7 @@
    "a": {
     "tid": 2,
     "team": "10 Years Later",
-    "proj": 71.57,
+    "proj": 71.56,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 9,
@@ -39,7 +39,7 @@
    "b": {
     "tid": 4,
     "team": "Foster!AussieForTD",
-    "proj": 80.0,
+    "proj": 79.99,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 7,
@@ -51,7 +51,7 @@
    "a": {
     "tid": 3,
     "team": "American Red Cross",
-    "proj": 104.49,
+    "proj": 104.5,
     "pts": 0.0,
     "rec": "10-2-0",
     "rank": 1,
@@ -72,7 +72,7 @@
    "a": {
     "tid": 7,
     "team": "No means no",
-    "proj": 100.34,
+    "proj": 100.33,
     "pts": 0.0,
     "rec": "4-8-0",
     "rank": 11,
@@ -81,7 +81,7 @@
    "b": {
     "tid": 8,
     "team": "Quinn647",
-    "proj": 105.99,
+    "proj": 105.98,
     "pts": 0.0,
     "rec": "7-5-0",
     "rank": 4,
@@ -93,7 +93,7 @@
    "a": {
     "tid": 9,
     "team": "Ryan-0 Hydrangea-1",
-    "proj": 86.81,
+    "proj": 86.84,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 8,
@@ -102,7 +102,7 @@
    "b": {
     "tid": 10,
     "team": "Sharty Waffles",
-    "proj": 84.97,
+    "proj": 84.98,
     "pts": 0.0,
     "rec": "4-8-0",
     "rank": 10,
@@ -123,7 +123,7 @@
    "b": {
     "tid": 12,
     "team": "The Process",
-    "proj": 111.28,
+    "proj": 111.3,
     "pts": 0.0,
     "rec": "7-5-0",
     "rank": 3,
