@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 10 11:10 PM EST",
+ "as_of": "Dec 11 12:10 AM EST",
  "season": 2026,
  "week": 14,
  "status": "in_progress",
@@ -9,7 +9,7 @@
    "a": {
     "tid": 1,
     "team": "Buffalo Bills+",
-    "proj": 110.57,
+    "proj": 110.56,
     "pts": 8.3,
     "rec": "7-6-0",
     "rank": 5,
@@ -18,7 +18,7 @@
    "b": {
     "tid": 8,
     "team": "Quinn647",
-    "proj": 107.15,
+    "proj": 107.12,
     "pts": 3.5,
     "rec": "7-6-0",
     "rank": 4,
@@ -39,7 +39,7 @@
    "b": {
     "tid": 11,
     "team": "The James Connor Experience",
-    "proj": 85.54,
+    "proj": 85.49,
     "pts": 0.0,
     "rec": "2-11-0",
     "rank": 12,
@@ -51,7 +51,7 @@
    "a": {
     "tid": 3,
     "team": "American Red Cross",
-    "proj": 104.94,
+    "proj": 104.88,
     "pts": 0.0,
     "rec": "11-2-0",
     "rank": 1,
@@ -60,7 +60,7 @@
    "b": {
     "tid": 7,
     "team": "No means no",
-    "proj": 94.09,
+    "proj": 94.13,
     "pts": 0.0,
     "rec": "5-8-0",
     "rank": 11,
@@ -72,20 +72,20 @@
    "a": {
     "tid": 4,
     "team": "Foster!AussieForTD",
-    "proj": 92.01,
+    "proj": 92.07,
     "pts": 4.8,
     "rec": "6-7-0",
     "rank": 8,
-    "win_prob": 0.64
+    "win_prob": 0.63
    },
    "b": {
     "tid": 9,
     "team": "Ryan-0 Hydrangea-1",
-    "proj": 79.06,
+    "proj": 79.07,
     "pts": 0.0,
     "rec": "6-7-0",
     "rank": 9,
-    "win_prob": 0.36
+    "win_prob": 0.37
    },
    "status": "in_progress"
   },
@@ -102,7 +102,7 @@
    "b": {
     "tid": 12,
     "team": "The Process",
-    "proj": 109.69,
+    "proj": 109.68,
     "pts": 0.0,
     "rec": "8-5-0",
     "rank": 2,
@@ -114,20 +114,20 @@
    "a": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 95.15,
-    "pts": 15.4,
+    "proj": 95.14,
+    "pts": 17.4,
     "rec": "8-5-0",
     "rank": 3,
-    "win_prob": 0.46
+    "win_prob": 0.48
    },
    "b": {
     "tid": 10,
     "team": "Sharty Waffles",
-    "proj": 96.82,
+    "proj": 96.8,
     "pts": 0.0,
     "rec": "5-8-0",
     "rank": 10,
-    "win_prob": 0.54
+    "win_prob": 0.52
    },
    "status": "in_progress"
   }
