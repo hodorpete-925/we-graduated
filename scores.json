@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 10 9:10 PM EST",
+ "as_of": "Dec 10 10:10 PM EST",
  "season": 2026,
  "week": 14,
  "status": "in_progress",
@@ -10,19 +10,19 @@
     "tid": 1,
     "team": "Buffalo Bills+",
     "proj": 110.53,
-    "pts": 3.8,
+    "pts": 8.2,
     "rec": "7-6-0",
     "rank": 5,
-    "win_prob": 0.55
+    "win_prob": 0.59
    },
    "b": {
     "tid": 8,
     "team": "Quinn647",
     "proj": 107.19,
-    "pts": 2.2,
+    "pts": 2.8,
     "rec": "7-6-0",
     "rank": 4,
-    "win_prob": 0.45
+    "win_prob": 0.41
    },
    "status": "in_progress"
   },
@@ -31,7 +31,7 @@
     "tid": 2,
     "team": "10 Years Later",
     "proj": 93.06,
-    "pts": 3.6,
+    "pts": 4.6,
     "rec": "7-6-0",
     "rank": 6,
     "win_prob": 0.6
@@ -39,7 +39,7 @@
    "b": {
     "tid": 11,
     "team": "The James Connor Experience",
-    "proj": 85.51,
+    "proj": 85.55,
     "pts": 0.0,
     "rec": "2-11-0",
     "rank": 12,
@@ -51,7 +51,7 @@
    "a": {
     "tid": 3,
     "team": "American Red Cross",
-    "proj": 104.97,
+    "proj": 104.99,
     "pts": 0.0,
     "rec": "11-2-0",
     "rank": 1,
@@ -60,7 +60,7 @@
    "b": {
     "tid": 7,
     "team": "No means no",
-    "proj": 94.16,
+    "proj": 94.12,
     "pts": 0.0,
     "rec": "5-8-0",
     "rank": 11,
@@ -72,11 +72,11 @@
    "a": {
     "tid": 4,
     "team": "Foster!AussieForTD",
-    "proj": 92.11,
-    "pts": 1.0,
+    "proj": 92.07,
+    "pts": 4.8,
     "rec": "6-7-0",
     "rank": 8,
-    "win_prob": 0.63
+    "win_prob": 0.66
    },
    "b": {
     "tid": 9,
@@ -85,7 +85,7 @@
     "pts": 0.0,
     "rec": "6-7-0",
     "rank": 9,
-    "win_prob": 0.37
+    "win_prob": 0.34
    },
    "status": "in_progress"
   },
@@ -93,7 +93,7 @@
    "a": {
     "tid": 5,
     "team": "I Wish Joel Didn't Confirm",
-    "proj": 103.15,
+    "proj": 103.16,
     "pts": 0.0,
     "rec": "6-7-0",
     "rank": 7,
@@ -114,8 +114,8 @@
    "a": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 95.09,
-    "pts": 11.5,
+    "proj": 95.11,
+    "pts": 12.5,
     "rec": "8-5-0",
     "rank": 3,
     "win_prob": 0.46
