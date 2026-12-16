@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 16 2:44 PM EST",
+ "as_of": "Dec 16 3:44 PM EST",
  "season": 2026,
  "week": 15,
  "status": "upcoming",
@@ -30,7 +30,7 @@
    "a": {
     "tid": 2,
     "team": "10 Years Later",
-    "proj": 93.27,
+    "proj": 93.26,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 5,
@@ -51,7 +51,7 @@
    "a": {
     "tid": 7,
     "team": "No means no",
-    "proj": 106.81,
+    "proj": 106.82,
     "pts": 0.0,
     "rec": "5-9-0",
     "rank": 11,
@@ -60,7 +60,7 @@
    "b": {
     "tid": 9,
     "team": "Ryan-0 Hydrangea-1",
-    "proj": 75.12,
+    "proj": 75.15,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 10,
@@ -72,7 +72,7 @@
    "a": {
     "tid": 10,
     "team": "Sharty Waffles",
-    "proj": 105.74,
+    "proj": 105.73,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 9,
