@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 16 3:44 PM EST",
+ "as_of": "Dec 17 1:17 PM EST",
  "season": 2026,
  "week": 15,
  "status": "upcoming",
@@ -9,7 +9,7 @@
    "a": {
     "tid": 1,
     "team": "Buffalo Bills+",
-    "proj": 111.24,
+    "proj": 111.39,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 6,
@@ -18,7 +18,7 @@
    "b": {
     "tid": 8,
     "team": "Quinn647",
-    "proj": 109.34,
+    "proj": 109.47,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 3,
@@ -30,20 +30,20 @@
    "a": {
     "tid": 2,
     "team": "10 Years Later",
-    "proj": 93.26,
+    "proj": 94.76,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 5,
-    "win_prob": 0.53
+    "win_prob": 0.55
    },
    "b": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 90.7,
+    "proj": 90.83,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.47
+    "win_prob": 0.45
    },
    "status": "in_progress"
   },
@@ -51,7 +51,7 @@
    "a": {
     "tid": 7,
     "team": "No means no",
-    "proj": 106.82,
+    "proj": 106.87,
     "pts": 0.0,
     "rec": "5-9-0",
     "rank": 11,
@@ -60,7 +60,7 @@
    "b": {
     "tid": 9,
     "team": "Ryan-0 Hydrangea-1",
-    "proj": 75.15,
+    "proj": 75.26,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 10,
@@ -72,20 +72,20 @@
    "a": {
     "tid": 10,
     "team": "Sharty Waffles",
-    "proj": 105.73,
+    "proj": 106.11,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 9,
-    "win_prob": 0.78
+    "win_prob": 0.77
    },
    "b": {
     "tid": 11,
     "team": "The James Connor Experience",
-    "proj": 79.41,
+    "proj": 80.62,
     "pts": 0.0,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.22
+    "win_prob": 0.23
    },
    "status": "in_progress"
   }
