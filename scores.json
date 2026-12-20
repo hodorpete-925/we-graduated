@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 20 2:10 PM EST",
+ "as_of": "Dec 20 3:10 PM EST",
  "season": 2026,
  "week": 15,
  "status": "in_progress",
@@ -9,20 +9,20 @@
    "a": {
     "tid": 1,
     "team": "Buffalo Bills+",
-    "proj": 119.68,
-    "pts": 41.14,
+    "proj": 96.62,
+    "pts": 59.98,
     "rec": "7-7-0",
     "rank": 6,
-    "win_prob": 0.36
+    "win_prob": 0.21
    },
    "b": {
     "tid": 8,
     "team": "Quinn647",
     "proj": 110.96,
-    "pts": 75.84,
+    "pts": 88.14,
     "rec": "8-6-0",
     "rank": 3,
-    "win_prob": 0.64
+    "win_prob": 0.79
    },
    "status": "in_progress"
   },
@@ -30,20 +30,20 @@
    "a": {
     "tid": 2,
     "team": "10 Years Later",
-    "proj": 92.35,
-    "pts": 49.14,
+    "proj": 92.36,
+    "pts": 55.02,
     "rec": "8-6-0",
     "rank": 5,
-    "win_prob": 0.68
+    "win_prob": 0.55
    },
    "b": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 90.84,
-    "pts": 52.08,
+    "proj": 90.83,
+    "pts": 54.18,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.32
+    "win_prob": 0.45
    },
    "status": "in_progress"
   },
@@ -52,19 +52,19 @@
     "tid": 7,
     "team": "No means no",
     "proj": 109.09,
-    "pts": 54.58,
+    "pts": 77.64,
     "rec": "5-9-0",
     "rank": 11,
-    "win_prob": 0.97
+    "win_prob": 0.99
    },
    "b": {
     "tid": 9,
     "team": "Ryan-0 Hydrangea-1",
     "proj": 74.08,
-    "pts": 14.92,
+    "pts": 17.94,
     "rec": "6-8-0",
     "rank": 10,
-    "win_prob": 0.03
+    "win_prob": 0.01
    },
    "status": "in_progress"
   },
@@ -72,20 +72,20 @@
    "a": {
     "tid": 10,
     "team": "Sharty Waffles",
-    "proj": 112.02,
-    "pts": 28.74,
+    "proj": 112.04,
+    "pts": 40.16,
     "rec": "6-8-0",
     "rank": 9,
-    "win_prob": 0.31
+    "win_prob": 0.38
    },
    "b": {
     "tid": 11,
     "team": "The James Connor Experience",
     "proj": 83.93,
-    "pts": 80.34,
+    "pts": 82.04,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.69
+    "win_prob": 0.62
    },
    "status": "in_progress"
   }
