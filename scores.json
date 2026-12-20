@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 20 12:10 PM EST",
+ "as_of": "Dec 20 1:10 PM EST",
  "season": 2026,
  "week": 15,
  "status": "in_progress",
@@ -9,20 +9,20 @@
    "a": {
     "tid": 1,
     "team": "Buffalo Bills+",
-    "proj": 119.81,
-    "pts": 20.7,
+    "proj": 119.68,
+    "pts": 32.3,
     "rec": "7-7-0",
     "rank": 6,
-    "win_prob": 0.53
+    "win_prob": 0.51
    },
    "b": {
     "tid": 8,
     "team": "Quinn647",
-    "proj": 110.82,
-    "pts": 52.74,
+    "proj": 110.9,
+    "pts": 63.84,
     "rec": "8-6-0",
     "rank": 3,
-    "win_prob": 0.47
+    "win_prob": 0.49
    },
    "status": "in_progress"
   },
@@ -30,20 +30,20 @@
    "a": {
     "tid": 2,
     "team": "10 Years Later",
-    "proj": 92.16,
-    "pts": 11.9,
+    "proj": 92.33,
+    "pts": 23.82,
     "rec": "8-6-0",
     "rank": 5,
-    "win_prob": 0.53
+    "win_prob": 0.51
    },
    "b": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 90.49,
-    "pts": 49.08,
+    "proj": 90.82,
+    "pts": 49.58,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.47
+    "win_prob": 0.49
    },
    "status": "in_progress"
   },
@@ -51,8 +51,8 @@
    "a": {
     "tid": 7,
     "team": "No means no",
-    "proj": 108.84,
-    "pts": 33.1,
+    "proj": 109.05,
+    "pts": 35.32,
     "rec": "5-9-0",
     "rank": 11,
     "win_prob": 0.92
@@ -61,7 +61,7 @@
     "tid": 9,
     "team": "Ryan-0 Hydrangea-1",
     "proj": 74.05,
-    "pts": 15.1,
+    "pts": 15.3,
     "rec": "6-8-0",
     "rank": 10,
     "win_prob": 0.08
@@ -72,20 +72,20 @@
    "a": {
     "tid": 10,
     "team": "Sharty Waffles",
-    "proj": 107.24,
-    "pts": 11.5,
+    "proj": 111.92,
+    "pts": 12.34,
     "rec": "6-8-0",
     "rank": 9,
-    "win_prob": 0.55
+    "win_prob": 0.58
    },
    "b": {
     "tid": 11,
     "team": "The James Connor Experience",
-    "proj": 83.94,
-    "pts": 32.84,
+    "proj": 83.93,
+    "pts": 46.04,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.45
+    "win_prob": 0.42
    },
    "status": "in_progress"
   }
