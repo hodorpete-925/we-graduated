@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 20 11:10 PM EST",
+ "as_of": "Dec 21 12:10 AM EST",
  "season": 2026,
  "week": 15,
  "status": "in_progress",
@@ -9,7 +9,7 @@
    "a": {
     "tid": 1,
     "team": "Buffalo Bills+",
-    "proj": 119.95,
+    "proj": 119.96,
     "pts": 94.4,
     "rec": "7-7-0",
     "rank": 6,
@@ -18,7 +18,7 @@
    "b": {
     "tid": 8,
     "team": "Quinn647",
-    "proj": 110.97,
+    "proj": 110.94,
     "pts": 117.74,
     "rec": "8-6-0",
     "rank": 3,
@@ -31,7 +31,7 @@
     "tid": 2,
     "team": "10 Years Later",
     "proj": 92.53,
-    "pts": 86.26,
+    "pts": 87.26,
     "rec": "8-6-0",
     "rank": 5,
     "win_prob": 0.23
@@ -39,8 +39,8 @@
    "b": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 90.85,
-    "pts": 85.58,
+    "proj": 90.8,
+    "pts": 86.08,
     "rec": "8-6-0",
     "rank": 4,
     "win_prob": 0.77
@@ -60,7 +60,7 @@
    "b": {
     "tid": 9,
     "team": "Ryan-0 Hydrangea-1",
-    "proj": 74.07,
+    "proj": 74.08,
     "pts": 53.5,
     "rec": "6-8-0",
     "rank": 10,
@@ -72,7 +72,7 @@
    "a": {
     "tid": 10,
     "team": "Sharty Waffles",
-    "proj": 113.41,
+    "proj": 113.42,
     "pts": 81.88,
     "rec": "6-8-0",
     "rank": 9,
@@ -81,7 +81,7 @@
    "b": {
     "tid": 11,
     "team": "The James Connor Experience",
-    "proj": 84.03,
+    "proj": 84.01,
     "pts": 102.94,
     "rec": "2-12-0",
     "rank": 12,
