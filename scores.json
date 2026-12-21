@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 20 8:10 PM EST",
+ "as_of": "Dec 20 9:10 PM EST",
  "season": 2026,
  "week": 15,
  "status": "in_progress",
@@ -9,11 +9,11 @@
    "a": {
     "tid": 1,
     "team": "Buffalo Bills+",
-    "proj": 119.92,
-    "pts": 83.0,
+    "proj": 119.95,
+    "pts": 84.1,
     "rec": "7-7-0",
     "rank": 6,
-    "win_prob": 0.02
+    "win_prob": 0.01
    },
    "b": {
     "tid": 8,
@@ -22,7 +22,7 @@
     "pts": 117.74,
     "rec": "8-6-0",
     "rank": 3,
-    "win_prob": 0.98
+    "win_prob": 0.99
    },
    "status": "in_progress"
   },
@@ -30,20 +30,20 @@
    "a": {
     "tid": 2,
     "team": "10 Years Later",
-    "proj": 92.5,
-    "pts": 69.36,
+    "proj": 92.53,
+    "pts": 78.56,
     "rec": "8-6-0",
     "rank": 5,
-    "win_prob": 0.17
+    "win_prob": 0.37
    },
    "b": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 90.82,
-    "pts": 70.68,
+    "proj": 90.88,
+    "pts": 80.28,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.83
+    "win_prob": 0.63
    },
    "status": "in_progress"
   },
@@ -72,8 +72,8 @@
    "a": {
     "tid": 10,
     "team": "Sharty Waffles",
-    "proj": 112.08,
-    "pts": 74.08,
+    "proj": 112.1,
+    "pts": 75.78,
     "rec": "6-8-0",
     "rank": 9,
     "win_prob": 0.23
@@ -81,8 +81,8 @@
    "b": {
     "tid": 11,
     "team": "The James Connor Experience",
-    "proj": 84.01,
-    "pts": 95.04,
+    "proj": 84.03,
+    "pts": 96.04,
     "rec": "2-12-0",
     "rank": 12,
     "win_prob": 0.77
