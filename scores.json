@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 21 8:10 PM EST",
+ "as_of": "Dec 21 9:10 PM EST",
  "season": 2026,
  "week": 15,
  "status": "in_progress",
@@ -19,7 +19,7 @@
     "tid": 8,
     "team": "Quinn647",
     "proj": 110.53,
-    "pts": 117.74,
+    "pts": 121.54,
     "rec": "8-6-0",
     "rank": 3,
     "win_prob": 0.99
@@ -34,16 +34,16 @@
     "pts": 87.26,
     "rec": "8-6-0",
     "rank": 5,
-    "win_prob": 0.23
+    "win_prob": 0.34
    },
    "b": {
     "tid": 6,
     "team": "Meet the Swifts",
     "proj": 90.61,
-    "pts": 86.08,
+    "pts": 85.98,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.77
+    "win_prob": 0.66
    },
    "status": "in_progress"
   },
@@ -73,10 +73,10 @@
     "tid": 10,
     "team": "Sharty Waffles",
     "proj": 112.05,
-    "pts": 81.88,
+    "pts": 89.38,
     "rec": "6-8-0",
     "rank": 9,
-    "win_prob": 0.15
+    "win_prob": 0.03
    },
    "b": {
     "tid": 11,
@@ -85,7 +85,7 @@
     "pts": 102.94,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.85
+    "win_prob": 0.97
    },
    "status": "in_progress"
   }
