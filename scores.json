@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 25 12:10 AM EST",
+ "as_of": "Dec 25 7:21 AM EST",
  "season": 2026,
  "week": 16,
  "status": "in_progress",
@@ -9,7 +9,7 @@
    "a": {
     "tid": 1,
     "team": "Buffalo Bills+",
-    "proj": 108.39,
+    "proj": 108.54,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 6,
@@ -18,7 +18,7 @@
    "b": {
     "tid": 2,
     "team": "10 Years Later",
-    "proj": 96.2,
+    "proj": 96.12,
     "pts": 16.5,
     "rec": "8-6-0",
     "rank": 5,
@@ -30,7 +30,7 @@
    "a": {
     "tid": 3,
     "team": "American Red Cross",
-    "proj": 117.79,
+    "proj": 117.71,
     "pts": 0.0,
     "rec": "12-2-0",
     "rank": 1,
@@ -39,7 +39,7 @@
    "b": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 93.55,
+    "proj": 93.47,
     "pts": 17.0,
     "rec": "8-6-0",
     "rank": 4,
@@ -51,7 +51,7 @@
    "a": {
     "tid": 4,
     "team": "Foster!AussieForTD",
-    "proj": 102.29,
+    "proj": 102.37,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 7,
@@ -60,7 +60,7 @@
    "b": {
     "tid": 11,
     "team": "The James Connor Experience",
-    "proj": 79.91,
+    "proj": 79.88,
     "pts": 3.4,
     "rec": "2-12-0",
     "rank": 12,
@@ -72,7 +72,7 @@
    "a": {
     "tid": 5,
     "team": "I Wish Joel Didn't Confirm",
-    "proj": 113.66,
+    "proj": 113.84,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 8,
@@ -81,7 +81,7 @@
    "b": {
     "tid": 7,
     "team": "No means no",
-    "proj": 97.08,
+    "proj": 97.15,
     "pts": 6.2,
     "rec": "5-9-0",
     "rank": 11,
@@ -93,20 +93,20 @@
    "a": {
     "tid": 8,
     "team": "Quinn647",
-    "proj": 111.23,
+    "proj": 111.39,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 3,
-    "win_prob": 0.47
+    "win_prob": 0.48
    },
    "b": {
     "tid": 12,
     "team": "The Process",
-    "proj": 114.19,
+    "proj": 114.08,
     "pts": 0.0,
     "rec": "9-5-0",
     "rank": 2,
-    "win_prob": 0.53
+    "win_prob": 0.52
    },
    "status": "in_progress"
   },
@@ -114,7 +114,7 @@
    "a": {
     "tid": 9,
     "team": "Ryan-0 Hydrangea-1",
-    "proj": 69.53,
+    "proj": 69.74,
     "pts": 18.06,
     "rec": "6-8-0",
     "rank": 10,
@@ -123,7 +123,7 @@
    "b": {
     "tid": 10,
     "team": "Sharty Waffles",
-    "proj": 107.85,
+    "proj": 107.79,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 9,
