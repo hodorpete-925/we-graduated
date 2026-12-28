@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 27 6:10 PM EST",
+ "as_of": "Dec 27 7:10 PM EST",
  "season": 2026,
  "week": 16,
  "status": "in_progress",
@@ -10,19 +10,19 @@
     "tid": 1,
     "team": "Buffalo Bills+",
     "proj": 101.36,
-    "pts": 85.02,
+    "pts": 90.52,
     "rec": "7-7-0",
     "rank": 6,
-    "win_prob": 0.37
+    "win_prob": 0.66
    },
    "b": {
     "tid": 2,
     "team": "10 Years Later",
-    "proj": 96.71,
-    "pts": 72.68,
+    "proj": 96.72,
+    "pts": 72.7,
     "rec": "8-6-0",
     "rank": 5,
-    "win_prob": 0.63
+    "win_prob": 0.34
    },
    "status": "in_progress"
   },
@@ -39,8 +39,8 @@
    "b": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 92.93,
-    "pts": 41.46,
+    "proj": 92.96,
+    "pts": 42.94,
     "rec": "8-6-0",
     "rank": 4,
     "win_prob": 0.01
@@ -52,7 +52,7 @@
     "tid": 4,
     "team": "Foster!AussieForTD",
     "proj": 93.55,
-    "pts": 43.8,
+    "pts": 45.7,
     "rec": "7-7-0",
     "rank": 7,
     "win_prob": 0.01
@@ -72,8 +72,8 @@
    "a": {
     "tid": 5,
     "team": "I Wish Joel Didn't Confirm",
-    "proj": 112.98,
-    "pts": 72.66,
+    "proj": 113.12,
+    "pts": 81.06,
     "rec": "6-8-0",
     "rank": 8,
     "win_prob": 0.99
@@ -82,7 +82,7 @@
     "tid": 7,
     "team": "No means no",
     "proj": 89.68,
-    "pts": 66.3,
+    "pts": 71.0,
     "rec": "5-9-0",
     "rank": 11,
     "win_prob": 0.01
@@ -97,16 +97,16 @@
     "pts": 82.4,
     "rec": "8-6-0",
     "rank": 3,
-    "win_prob": 0.56
+    "win_prob": 0.4
    },
    "b": {
     "tid": 12,
     "team": "The Process",
-    "proj": 115.34,
-    "pts": 49.84,
+    "proj": 115.39,
+    "pts": 62.34,
     "rec": "9-5-0",
     "rank": 2,
-    "win_prob": 0.44
+    "win_prob": 0.6
    },
    "status": "in_progress"
   },
@@ -118,7 +118,7 @@
     "pts": 94.26,
     "rec": "6-8-0",
     "rank": 10,
-    "win_prob": 0.93
+    "win_prob": 0.94
    },
    "b": {
     "tid": 10,
@@ -127,7 +127,7 @@
     "pts": 72.28,
     "rec": "6-8-0",
     "rank": 9,
-    "win_prob": 0.07
+    "win_prob": 0.06
    },
    "status": "in_progress"
   }
