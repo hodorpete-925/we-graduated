@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 28 12:10 AM EST",
+ "as_of": "Dec 28 7:21 AM EST",
  "season": 2026,
  "week": 16,
  "status": "in_progress",
@@ -9,7 +9,7 @@
    "a": {
     "tid": 1,
     "team": "Buffalo Bills+",
-    "proj": 101.36,
+    "proj": 101.22,
     "pts": 90.52,
     "rec": "7-7-0",
     "rank": 6,
@@ -18,7 +18,7 @@
    "b": {
     "tid": 2,
     "team": "10 Years Later",
-    "proj": 96.77,
+    "proj": 96.85,
     "pts": 84.3,
     "rec": "8-6-0",
     "rank": 5,
@@ -30,7 +30,7 @@
    "a": {
     "tid": 3,
     "team": "American Red Cross",
-    "proj": 119.38,
+    "proj": 119.43,
     "pts": 101.94,
     "rec": "12-2-0",
     "rank": 1,
@@ -39,7 +39,7 @@
    "b": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 93.03,
+    "proj": 93.11,
     "pts": 50.34,
     "rec": "8-6-0",
     "rank": 4,
@@ -51,7 +51,7 @@
    "a": {
     "tid": 4,
     "team": "Foster!AussieForTD",
-    "proj": 93.68,
+    "proj": 93.64,
     "pts": 45.7,
     "rec": "7-7-0",
     "rank": 7,
@@ -60,7 +60,7 @@
    "b": {
     "tid": 11,
     "team": "The James Connor Experience",
-    "proj": 81.29,
+    "proj": 81.26,
     "pts": 99.82,
     "rec": "2-12-0",
     "rank": 12,
@@ -72,7 +72,7 @@
    "a": {
     "tid": 5,
     "team": "I Wish Joel Didn't Confirm",
-    "proj": 113.34,
+    "proj": 113.31,
     "pts": 133.04,
     "rec": "6-8-0",
     "rank": 8,
@@ -81,7 +81,7 @@
    "b": {
     "tid": 7,
     "team": "No means no",
-    "proj": 89.68,
+    "proj": 89.71,
     "pts": 71.0,
     "rec": "5-9-0",
     "rank": 11,
@@ -93,7 +93,7 @@
    "a": {
     "tid": 8,
     "team": "Quinn647",
-    "proj": 112.54,
+    "proj": 112.61,
     "pts": 82.4,
     "rec": "8-6-0",
     "rank": 3,
@@ -102,7 +102,7 @@
    "b": {
     "tid": 12,
     "team": "The Process",
-    "proj": 115.64,
+    "proj": 115.71,
     "pts": 71.04,
     "rec": "9-5-0",
     "rank": 2,
@@ -123,7 +123,7 @@
    "b": {
     "tid": 10,
     "team": "Sharty Waffles",
-    "proj": 108.59,
+    "proj": 108.63,
     "pts": 76.28,
     "rec": "6-8-0",
     "rank": 9,
