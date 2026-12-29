@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 28 7:21 AM EST",
+ "as_of": "Dec 28 8:10 PM EST",
  "season": 2026,
  "week": 16,
  "status": "in_progress",
@@ -13,16 +13,16 @@
     "pts": 90.52,
     "rec": "7-7-0",
     "rank": 6,
-    "win_prob": 0.47
+    "win_prob": 0.45
    },
    "b": {
     "tid": 2,
     "team": "10 Years Later",
-    "proj": 96.85,
+    "proj": 97.19,
     "pts": 84.3,
     "rec": "8-6-0",
     "rank": 5,
-    "win_prob": 0.53
+    "win_prob": 0.55
    },
    "status": "in_progress"
   },
@@ -30,7 +30,7 @@
    "a": {
     "tid": 3,
     "team": "American Red Cross",
-    "proj": 119.43,
+    "proj": 120.15,
     "pts": 101.94,
     "rec": "12-2-0",
     "rank": 1,
@@ -39,7 +39,7 @@
    "b": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 93.11,
+    "proj": 93.2,
     "pts": 50.34,
     "rec": "8-6-0",
     "rank": 4,
@@ -51,7 +51,7 @@
    "a": {
     "tid": 4,
     "team": "Foster!AussieForTD",
-    "proj": 93.64,
+    "proj": 93.96,
     "pts": 45.7,
     "rec": "7-7-0",
     "rank": 7,
@@ -72,7 +72,7 @@
    "a": {
     "tid": 5,
     "team": "I Wish Joel Didn't Confirm",
-    "proj": 113.31,
+    "proj": 113.29,
     "pts": 133.04,
     "rec": "6-8-0",
     "rank": 8,
@@ -93,7 +93,7 @@
    "a": {
     "tid": 8,
     "team": "Quinn647",
-    "proj": 112.61,
+    "proj": 112.44,
     "pts": 82.4,
     "rec": "8-6-0",
     "rank": 3,
@@ -102,7 +102,7 @@
    "b": {
     "tid": 12,
     "team": "The Process",
-    "proj": 115.71,
+    "proj": 115.84,
     "pts": 71.04,
     "rec": "9-5-0",
     "rank": 2,
@@ -114,20 +114,20 @@
    "a": {
     "tid": 9,
     "team": "Ryan-0 Hydrangea-1",
-    "proj": 75.64,
+    "proj": 75.63,
     "pts": 94.26,
     "rec": "6-8-0",
     "rank": 10,
-    "win_prob": 0.88
+    "win_prob": 0.86
    },
    "b": {
     "tid": 10,
     "team": "Sharty Waffles",
-    "proj": 108.63,
+    "proj": 109.18,
     "pts": 76.28,
     "rec": "6-8-0",
     "rank": 9,
-    "win_prob": 0.12
+    "win_prob": 0.14
    },
    "status": "in_progress"
   }
