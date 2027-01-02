@@ -1,5 +1,5 @@
 {
- "as_of": "Jan 1 7:21 AM EST",
+ "as_of": "Jan 2 10:37 AM EST",
  "season": 2026,
  "week": 17,
  "status": "in_progress",
@@ -9,7 +9,7 @@
    "a": {
     "tid": 3,
     "team": "American Red Cross",
-    "proj": 120.66,
+    "proj": 120.46,
     "pts": 36.5,
     "rec": "12-2-0",
     "rank": 1,
@@ -18,7 +18,7 @@
    "b": {
     "tid": 8,
     "team": "Quinn647",
-    "proj": 115.64,
+    "proj": 115.86,
     "pts": 10.6,
     "rec": "8-6-0",
     "rank": 3,
@@ -30,20 +30,20 @@
    "a": {
     "tid": 4,
     "team": "Foster!AussieForTD",
-    "proj": 89.79,
+    "proj": 89.98,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 7,
-    "win_prob": 0.48
+    "win_prob": 0.52
    },
    "b": {
     "tid": 7,
     "team": "No means no",
-    "proj": 97.05,
+    "proj": 94.06,
     "pts": 4.2,
     "rec": "5-9-0",
     "rank": 11,
-    "win_prob": 0.52
+    "win_prob": 0.48
    },
    "status": "in_progress"
   },
@@ -51,20 +51,20 @@
    "a": {
     "tid": 5,
     "team": "I Wish Joel Didn't Confirm",
-    "proj": 109.57,
+    "proj": 109.12,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 8,
-    "win_prob": 0.78
+    "win_prob": 0.77
    },
    "b": {
     "tid": 11,
     "team": "The James Connor Experience",
-    "proj": 81.69,
+    "proj": 81.67,
     "pts": 0.0,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.22
+    "win_prob": 0.23
    },
    "status": "in_progress"
   },
@@ -72,20 +72,20 @@
    "a": {
     "tid": 6,
     "team": "Meet the Swifts",
-    "proj": 91.01,
+    "proj": 82.1,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.36
+    "win_prob": 0.16
    },
    "b": {
     "tid": 12,
     "team": "The Process",
-    "proj": 98.15,
+    "proj": 113.53,
     "pts": 15.9,
     "rec": "9-5-0",
     "rank": 2,
-    "win_prob": 0.64
+    "win_prob": 0.84
    },
    "status": "in_progress"
   }
